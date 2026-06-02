@@ -1,0 +1,89 @@
+@use "helpers/vars" as *;
+
+[class] {
+  margin: ptrm(0);
+  padding: ptrm(0);
+  list-style: none;
+  border: none;
+  text-decoration: none;
+  background-color: transparent;
+}
+
+*,
+*::before,
+*::after {
+  hyphens: auto;
+  color: inherit;
+  font-size: 100%;
+  text-wrap: balance;
+  font-family: inherit;
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+
+:focus-visible {
+  outline: ptrm(3) dashed var(--color-main);
+}
+
+::spelling-error {
+  background-color: #E53935;
+}
+
+::selection {
+  color: var(--color-light);
+  background-color: var(--color-secondary);
+}
+
+html,
+body {
+  width: 100%;
+  margin: ptrm(0);
+  scroll-behavior: smooth;
+}
+
+[inert],
+[inert] *,
+[disabled]:where(
+  button,
+  fieldset,
+  optgroup,
+  option,
+  select,
+  textarea,
+  input) {
+  opacity: 0.7;
+  pointer-events: none;
+  cursor: default;
+  user-select: none;
+}
+
+button,
+select,
+option,
+input,
+textarea {
+  cursor: pointer;
+}
+
+input:focus-visible,
+textarea:focus-visible {
+  cursor: text;
+}
+
+input:where(
+  [type="text"],
+  [type="tel"],
+  [type="email"],
+  [type="number"],
+  [type="password"],
+  [type="url"]
+):focus-visible {
+  cursor: text;
+}
+
+img,
+video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}

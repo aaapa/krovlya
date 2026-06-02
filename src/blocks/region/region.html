@@ -1,0 +1,51 @@
+<section class="region" aria-labelledby="region-title" data-js-region>
+ <div class="region__inner">
+  <hgroup class="region__info">
+   <h3 class="title title--medium" id="region-title">Где будем работать?</h3>
+   <p class="region__subtitle">Это влияет на стоимость выезда. Казань и ближний пригород — выезд бесплатный</p>
+  </hgroup>
+  <div class="region__main">
+   <div class="region__work-options">
+    <h3 class="region__work-options-title">Удаленность от черты города (км)</h3>
+    <div class="region__work-options-param">
+     <div class="region__range range" data-js-range>
+      <span class="range__track" data-js-range-track></span>
+      <button class="range__button" data-js-range-button
+        role="slider"
+        aria-valuemin="3"
+        aria-valuemax="30"
+        aria-valuenow="10"
+         data-js-range-step="0.5"><span class="visually-hidden">Удаленность от черты города</span></button>
+      <span class="range__progress" data-js-range-progress></span>
+     </div>
+     <span class="region__work-options-param-value" data-js-range-value aria-hidden="true">0 км</span>
+     <span class="visually-hidden" data-js-range-value-hidden>Удаленность от черты города (км): 0 км</span>      
+    </div>
+    <p class="region__work-options-hint">В черте города и ближнем пригороде — выезд бесплатно</p>
+   </div>
+   <div class="region__timeline">
+    <h3 class="region__timeline-title">Срочность работ</h3>
+    <ul class="region__timeline-list">
+     <li class="region__timeline-list-item">
+      <article class="region__timeline-card">
+       <h3 class="region__timeline-card-title">Гибко (-5%)</h3>
+       <p class="region__timeline-card-desc">Месяц или больше</p>
+      </article>
+     </li>
+     <li class="region__timeline-list-item">
+      <article class="region__timeline-card">
+       <h3 class="region__timeline-card-title">Обычно</h3>
+       <p class="region__timeline-card-desc">2-3 недели</p>
+      </article>
+     </li>
+     <li class="region__timeline-list-item">
+      <article class="region__timeline-card">
+       <h3 class="region__timeline-card-title">Срочно (+10%)</h3>
+       <p class="region__timeline-card-desc">1-2 недели</p>
+      </article>
+     </li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>

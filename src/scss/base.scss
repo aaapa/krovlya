@@ -1,0 +1,28 @@
+html,
+body {
+  color: var(--color-dark);
+  display: flex;
+  flex-direction: column;
+  font-family: "Geologica", sans-serif;
+  font-weight: 400;
+  line-height: 1.1;
+  scrollbar-gutter: stable;
+  background-color: #EEF6FB;
+}
+
+.container {
+  width: 100%; 
+  max-width: var(--container-width);
+  padding-inline: var(--container-padding);
+  margin-inline: auto;
+}
+
+.main {
+  flex-grow: 1;
+}
+
+.tippy {
+  &-arrow {
+    transition: none !important;
+  }
+}

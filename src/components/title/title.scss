@@ -1,0 +1,13 @@
+.title {
+  color: var(--color-dark);
+  font-weight: 400;
+
+  &--big {
+    font-family: "Tektur", sans-serif;
+    @include fluid-text(65, 30);
+  }
+
+  &--medium {
+    @include fluid-text(28, 18);    
+  }
+}

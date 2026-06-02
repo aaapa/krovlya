@@ -1,0 +1,14 @@
+@use "functions" as *;
+
+:root {
+  --opacity: 0.5;
+  --scale: 0.9;
+  
+  --container-width: #{ptrm(1300)};
+  --container-padding: #{ptrm(16)};
+
+  --color-light: white;
+  --color-dark: black;
+  --color-main: #3166CF;
+  --color-secondary: #011035;
+}

@@ -1,0 +1,38 @@
+.home {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  background:
+    linear-gradient(rgba(22, 24, 33, 0.44), rgba(22, 24, 33, 0.44)), 
+    url('imgs/home/home-background.webp') no-repeat center / cover;
+    
+  &__inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__title {
+    color: var(--color-light);
+    font-weight: 700;
+  }
+
+  &__desc {
+    color: var(--color-light);
+    margin-block: ptrm(15) ptrm(35);
+    text-align: center;
+    @include fluid-text(28, 16);
+  }
+
+  &__actions {
+    display: flex;
+    gap: ptrm(20);
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+  }
+}

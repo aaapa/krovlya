@@ -1,0 +1,159 @@
+.file-uploader {
+  width: 100%;
+  max-width: ptrm(520);
+  min-height: ptrm(125);
+  display: flex;
+  gap: ptrm(10);
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  border-radius: ptrm(15);
+  border: ptrm(3) dashed transparent;
+  @include trns;
+  background-color: #F0F1F2;
+
+  @include hover {
+    background-color: #E8E9EA;
+  }
+
+  &:active {
+    background-color: #E0E1E2;
+  }
+
+  &--is-dragover {
+    border-color: var(--color-main);
+  }
+
+  &__upload {
+    width: 100%;
+    height: 100%;
+    padding-block: ptrm(18) ptrm(25);
+    padding-inline: ptrm(15);
+    display: flex;
+    gap: ptrm(10);
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    cursor: pointer;
+
+    &-main {
+      display: flex;
+      gap: ptrm(10);
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;      
+    }
+  }
+
+  &__text {
+    color: alpha(var(--color-secondary), 0.70);
+    font-weight: 300;
+    text-align: center;
+  }
+
+  &__hint {
+    color: alpha(var(--color-secondary), 0.50);
+    font-weight: 200;
+    text-align: center;
+  }
+
+  &__input {
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: ptrm(0);
+    left: ptrm(0);
+    opacity: 0;
+  }
+
+  &:has(&__input:focus-visible) {
+    border-color: var(--color-main);
+  }
+
+  &__list {
+    width: 100%;
+    padding-inline: ptrm(15);
+    padding-bottom: ptrm(15);
+    display: flex;
+    flex-wrap: wrap;
+    gap: ptrm(10);
+    align-items: center;
+    justify-content: center;
+
+    &-item {
+      display: flex;
+    }    
+  }
+
+  &__preview {
+    position: relative;
+    width: ptrm(110);
+    height: ptrm(110);
+    border-radius: ptrm(10);
+    overflow: hidden;
+
+    &-image {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  }
+
+  &__delete-file-button {
+    color: var(--color-light);
+    width: ptrm(24);
+    height: ptrm(24);
+    position: absolute;
+    top: ptrm(6);
+    right: ptrm(6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    cursor: pointer;
+    @include trns;
+    background-color: alpha(var(--color-dark), 0.70);
+
+    @include hover {
+      background-color: alpha(var(--color-dark), 0.80);
+      transform: scale(1.05);
+    }
+
+    &:active {
+      transform: scale(0.95);
+    }
+  }
+
+  &__delete-file-icon {
+    @include square(ptrm(12));
+    display: block;
+    position: relative;
+
+    &::before,
+    &::after {
+      content: "";
+      width: 100%;
+      height: ptrm(1.5);
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      border-radius: ptrm(1);
+      background-color: white;
+    }
+
+    &::before {
+      transform: translate(-50%, -50%) rotate(45deg);
+    }
+
+    &::after {
+      transform: translate(-50%, -50%) rotate(-45deg);
+    }
+  }
+
+  &__error {
+    color: #E53935;
+    text-align: center;
+  }
+}

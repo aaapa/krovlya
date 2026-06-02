@@ -1,0 +1,34 @@
+.button {
+  color: var(--color-light);
+  padding-block: ptrm(20);
+  padding-inline: ptrm(10);
+  display: inline-flex;
+  gap: ptrm(10);
+  align-items: center;
+  justify-content: center;
+  border-radius: ptrm(20);
+  text-align: center;
+  @include trns;
+
+  &:active {
+    scale: var(--scale);
+  }
+
+  &--main {
+    background-color: var(--color-main);
+
+    @include hover {
+      background-color: var(--color-secondary);
+    }
+  }
+
+  &--secondary {
+    color: var(--color-secondary);
+    background-color: var(--color-light);
+
+    @include hover {
+      color: var(--color-light);
+      background-color: var(--color-secondary);
+    }    
+  }
+}

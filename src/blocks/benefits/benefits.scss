@@ -1,0 +1,86 @@
+.benefits {
+  width: 100%;
+  padding-block: ptrm(40);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  content-visibility: auto;
+  contain-intrinsic-size: auto ptrm(830);
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(55);
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    @include mobile {
+      gap: ptrm(30);
+    }
+  }
+
+  &__list {
+    width: 100%;
+    display: grid;
+    gap: ptrm(20);
+    grid-template-columns: repeat(4, 1fr);
+
+    @include mobile {
+      grid-template-columns: 1fr;
+    }
+
+    &-item {
+      width: 100%;
+
+      &:nth-child(2),
+      &:nth-child(4),
+      &:nth-child(7) {
+        grid-column: span 2;
+
+        @include mobile {
+          grid-column: span 1;
+        }
+      }
+    }
+  }
+
+  &__card {
+    padding: ptrm(20);
+    min-height: ptrm(155);
+    border-radius: ptrm(20);
+    height: 100%;
+    box-sizing: border-box;
+
+    @include mobile {
+      min-height: ptrm(100);
+    }
+
+    &-title {
+      font-size: ptrm(20);
+      font-weight: 400;
+    }
+  }
+
+  &__list {
+    &-item {
+      &:nth-child(1) .benefits__card,
+      &:nth-child(3) .benefits__card,
+      &:nth-child(5) .benefits__card,
+      &:nth-child(7) .benefits__card,
+      &:nth-child(9) .benefits__card {
+        color: var(--color-light);
+        background-color: var(--color-main);
+      }
+
+      &:nth-child(2) .benefits__card,
+      &:nth-child(4) .benefits__card,
+      &:nth-child(6) .benefits__card,
+      &:nth-child(8) .benefits__card {
+        color: var(--color-dark);
+        background-color: var(--color-light);
+      }
+    }
+  }
+}

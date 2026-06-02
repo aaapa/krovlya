@@ -1,0 +1,101 @@
+.header {
+  width: 100%;
+  min-height: ptrm(120);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  position: fixed;
+  top: ptrm(0);
+  left:ptrm(0);
+  z-index: 100;
+  background-color: var(--color-light);
+  @include trns;
+
+  &--is-scrolled {
+    min-height: ptrm(72);
+  }
+
+  @include tablet {
+    min-height: ptrm(72);
+  }
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include tablet {
+      gap: ptrm(20);
+    }
+  }
+
+  &__menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @include tablet {
+      width: 100%;
+      height: 100dvh;
+      position: absolute;
+      top: ptrm(0);
+      left: -100%;
+      gap: ptrm(30);
+      flex-direction: column;
+      background-color: rgba(0, 0, 0, 0.7);
+      @include trns(0.35s);
+
+      &--is-open {
+        left: ptrm(0);
+      }
+    }
+  }
+
+  &__nav {
+    padding-inline: ptrm(50) ptrm(80);
+    display: flex;
+    align-items: center;
+
+    @include tablet {
+      padding-inline: ptrm(0);
+      flex-direction: column;
+    }
+  }
+
+  &__list {
+    display: flex;
+    gap: ptrm(42);
+    align-items: center;
+
+    @include tablet {
+      gap: ptrm(20);
+      flex-direction: column;
+    }
+
+    &-item {
+      display: flex;
+    }
+  }
+
+  &__link {
+    color: var(--color-secondary);
+    display: inline-block;
+    font-size: ptrm(18);
+    text-align: center;
+    @include trns;
+
+    @include hover {
+      color: var(--color-main);
+    }
+
+    &:active {
+      scale: var(--scale);
+    }
+
+    @include tablet {
+      color: var(--color-light);
+    }
+  }
+}

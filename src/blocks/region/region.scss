@@ -1,0 +1,126 @@
+.region {
+  width: 100%;
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(45);
+    flex-direction: column;
+  }
+
+  &__info {
+    display: flex;
+    gap: ptrm(5);
+    flex-direction: column;
+  }
+
+  &__subtitle {
+    color: alpha(var(--color-dark), 0.5);
+  }
+
+  &__main {
+    display: grid;
+    gap: ptrm(20);
+    grid-template-columns: repeat(2, 1fr);
+
+    @include mobile {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__work-options {
+    width: 100%;
+    min-height: ptrm(135);
+    padding: ptrm(20);
+    display: flex;
+    gap: ptrm(35);
+    flex-direction: column;
+    border-radius: ptrm(20);
+    background-color: var(--color-light);
+
+    &-title {
+      font-weight: 400;
+    }
+
+    &-param {
+      width: 100%;
+      display: flex;
+      gap: ptrm(40);
+      align-items: center;
+
+      &-value {
+        min-width: ptrm(70);
+        white-space: nowrap;
+        text-align: end;
+        flex-shrink: 0;
+      }
+    }
+
+    &-hint {
+      color: alpha(var(--color-dark), 0.5);
+    }
+  }
+  
+  &__range {
+    max-width: none;
+  }
+
+  &__timeline {
+    width: 100%;
+    min-height: ptrm(135);
+    padding: ptrm(20);
+    display: flex;
+    gap: ptrm(23);
+    flex-direction: column;
+    border-radius: ptrm(20);
+    background-color: var(--color-light);
+
+    &-list {
+      width: 100%;
+      display: flex;
+      gap: ptrm(15);
+      flex-wrap: wrap;
+      align-items: center;
+
+      &-item {
+        display: flex;
+        align-items: center;
+      }
+    }
+
+    &-card {
+      padding: ptrm(15);
+      display: flex;
+      gap: ptrm(5);
+      flex-direction: column;
+      cursor: pointer;
+      border-radius: ptrm(20);
+      @include trns;
+      background-color: rgba(185, 217, 237, 0.50);
+
+      &--is-selected {
+        cursor: default;
+        background-color: alpha(var(--color-main), 0.8);
+      }
+
+      @include hover {
+        &:not(.region__timeline-card--is-selected) {
+          background-color: alpha(var(--color-main), 0.7);
+        }
+      }
+
+      &:active {
+        scale: var(--scale);
+      }
+
+      &-title {
+        font-weight: 400;
+      }
+
+      &-desc {
+        color: alpha(var(--color-dark), 0.5);
+      }
+    }
+  }
+}

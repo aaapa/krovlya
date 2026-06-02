@@ -1,0 +1,41 @@
+<section class="calc fullscreen" aria-labelledby="calc-title" data-js-calc>
+ <div class="calc__inner container">
+  <h2 class="title title--medium" id="calc-title">Онлайн-калькулятор</h2>
+    <header class="calc__header">
+     <div class="calc__steps">
+      <span class="visually-hidden" aria-live="polite" data-js-calc-steps-info>Текущий шаг: 1 из 6. Тип крыши</span>
+      <div class="calc__steps-progress" role="progressbar" aria-valuemin="1" aria-valuemax="6" aria-valuenow="1" data-js-calc-steps-progress>
+       <span class="visually-hidden">Прогресс заполнения онлайн-калькулятора</span>
+       <span class="calc__steps-progress-fill" style="width: 0%" data-js-calc-steps-progress-fill></span>
+      </div>
+      <nav class="calc__steps-nav">
+       <ol class="calc__steps-list" data-js-calc-steps-list></ol>
+      </nav>
+     </div>
+    </header>
+   <div class="calc__main" data-js-calc-main>
+   <load src="/src/blocks/type-roof/type-roof.html"/>
+   <load src="/src/blocks/house-sizes/house-sizes.html"/>
+   <load src="/src/blocks/roof-materials/roof-materials.html"/>
+   <load src="/src/blocks/additional-options/additional-options.html"/>
+   <load src="/src/blocks/region/region.html"/>
+   <load src="/src/blocks/result/result.html"/>
+  </div>
+   <footer class="calc__footer" data-js-calc-footer>
+    <menu class="calc__actions">
+     <li class="calc__actions-item">
+      <button class="calc__actions-button calc__actions-button--back button button--secondary" data-js-calc-back-button>
+       <span class="calc__actions-button-icon icon icon--arrow-left-long"></span>    
+       <span>Назад</span>
+      </button>
+     </li>
+     <li class="calc__actions-item">
+      <button class="calc__actions-button calc__actions-button--next button button--main" data-js-calc-next-button>
+       <span>Далее</span>
+       <span class="calc__actions-button-icon icon icon--arrow-right-long"></span>
+      </button>
+     </li>    
+    </menu>
+   </footer>
+ </div>
+</section>

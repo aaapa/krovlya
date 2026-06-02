@@ -1,0 +1,44 @@
+[
+  {
+    "id": "single-pitched",
+    "image": "type-roof-single-pitched.svg",
+    "name": "Односкатная",
+    "complexity": "Простая"
+  },
+  {
+    "id": "gable",
+    "image": "type-roof-gable-roof.svg",
+    "name": "Двухскатная",
+    "complexity": "Простая"
+  },
+  {
+    "id": "flat",
+    "image": "type-roof-flat.svg",
+    "name": "Плоская",
+    "complexity": "Простая"
+  },
+  {
+    "id": "hip",
+    "image": "type-roof-hip-roof.svg",
+    "name": "Четырехскатная (вальмовая)",
+    "complexity": "Средняя"
+  },
+  {
+    "id": "tent",
+    "image": "type-roof-tent-roof.svg",
+    "name": "Шатровая",
+    "complexity": "Средняя"
+  },
+  {
+    "id": "attic",
+    "image": "type-roof-attic.svg",
+    "name": "Мансардная (ломанная)",
+    "complexity": "Средняя"
+  },
+  {
+    "id": "multi-gable",
+    "image": "type-roof-multi-gable.svg",
+    "name": "Многощипцовая",
+    "complexity": "Сложная"
+  }
+]

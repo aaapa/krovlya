@@ -1,0 +1,74 @@
+.portfolio {
+  width: 100%;
+  padding-block: ptrm(40);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  content-visibility: auto;
+  contain-intrinsic-size: auto ptrm(830);
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__slider {
+    width: 100%;
+    margin-block: ptrm(40) ptrm(90);
+    overflow: hidden;
+
+    &-slides {
+      display: flex;
+    }
+
+    &-slide {
+      height: auto;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+    }
+  }
+
+  &__card {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  
+    &-image {
+      width: ptrm(300);
+      height: ptrm(400);
+      object-fit: cover;
+      border-radius: ptrm(40);
+    }
+  }
+
+  &__metrics {
+    width: 100%;
+    display: flex;
+    gap: ptrm(25);
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  &__metric {
+    display: flex;
+    gap: ptrm(5);
+    flex-direction: column;
+
+    &-value {
+      color: var(--color-secondary);
+      font-family: "Geologica";
+    }
+
+    &-text {
+      color: var(--color-secondary);
+    }
+  }
+}

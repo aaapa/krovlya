@@ -1,0 +1,86 @@
+[
+  {
+    "id": "demontazh",
+    "title": "Демонтаж старой кровли",
+    "description": "аккуратный снос, защита стен",
+    "price_value": 120,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "uteplenie",
+    "title": "Утепление минватой",
+    "description": "базальт, по СНиП",
+    "price_value": 420,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "paroizolyaciya",
+    "title": "Пароизоляция",
+    "description": "защита от конденсата",
+    "price_value": 180,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "gidroizolyaciya",
+    "title": "Гидроизоляция",
+    "description": "диффузионная мембрана",
+    "price_value": 190,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "obreshetka-razryazhennaya",
+    "title": "Обрешётка разряжённая",
+    "description": "под металлическую кровлю",
+    "price_value": 180,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "obreshetka-sploshnaya",
+    "title": "Обрешетка сплошная",
+    "description": "для мягкой черепицы",
+    "price_value": 350,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "mauerlat",
+    "title": "Мауэрлат",
+    "description": "балка по периметру",
+    "price_value": 400,
+    "price_unit": "₽/пог.м"
+  },
+  {
+    "id": "stropilnaya-sistema",
+    "title": "Стропильная система",
+    "description": "простая, с антисептиком",
+    "price_value": 520,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "dobornye-elementy",
+    "title": "Доборные элементы",
+    "description": "карниз, фронтон, торец",
+    "price_value": 350,
+    "price_unit": "₽/м²"
+  },
+  {
+    "id": "vodostok",
+    "title": "Водосток",
+    "description": "желоб+труба+воронки",
+    "price_value": 1650,
+    "price_unit": "₽/пог.м"
+  },
+  {
+    "id": "snegozaderzhateli",
+    "title": "Снегозадержатели",
+    "description": "трубчатые/пластинчатые",
+    "price_value": 850,
+    "price_unit": "₽/пог.м"
+  },
+  {
+    "id": "podshiv-sofitom",
+    "title": "Подшив софитом",
+    "description": "перфорированные",
+    "price_value": 850,
+    "price_unit": "₽/м²"
+  }
+]

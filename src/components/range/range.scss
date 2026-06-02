@@ -1,0 +1,56 @@
+.range {
+  width: 100%;
+  max-width: ptrm(350);
+  height: ptrm(5);
+  position: relative;
+  display: inline-block;
+
+  &__track {
+    width: inherit;
+    height: inherit;
+    display: inline-block;
+    position: absolute;
+    top: ptrm(0);
+    left: ptrm(0);
+    border-radius: ptrm(3);
+    background-color: alpha(var(--color-main), 0.3);
+  }
+
+  &__progress {
+    width: 0%;
+    height: inherit;
+    display: inline-block;
+    position: absolute;
+    top: ptrm(0);
+    left: ptrm(0);
+    border-radius: ptrm(3);
+    background-color: var(--color-main);
+    pointer-events: none;
+  }
+
+  &__button {
+    @include square(ptrm(20));
+    display: inline-block;
+    @include abs-x;
+    top: ptrm(-7);
+    z-index: 1;
+    border: none;
+    cursor: pointer;
+    border-radius: 50%;
+    background-color: var(--color-main);
+    touch-action: none;
+
+    @include hover {
+      background-color: var(--color-secondary);
+    }
+
+    &:active {
+      background-color: alpha(var(--color-secondary), 0.8);
+    }
+
+    &--active {
+      scale: 1.3;
+      background-color: var(--color-secondary);
+    }
+  }
+}

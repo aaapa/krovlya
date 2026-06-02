@@ -1,0 +1,135 @@
+.house-sizes {
+  width: 100%;
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(30);
+    flex-direction: column;
+  }
+
+  &__info {
+    display: flex;
+    gap: ptrm(5);
+    flex-direction: column;
+  }
+
+  &__subtitle {
+    color: alpha(var(--color-dark), 0.5);
+  }
+
+  &__main {
+    width: 100%;
+    display: flex;
+    gap: ptrm(35);
+    justify-content: space-between;
+
+    @include mobile {
+      flex-direction: column;
+      justify-content: start;
+    }
+  }
+
+  &__params {
+    width: 100%;
+    display: flex;
+    gap: ptrm(45);
+    flex-direction: column;
+  }
+
+  &__param {
+    width: 100%;
+    display: flex;
+    gap: ptrm(25);
+    flex-direction: column;
+
+    &-name {
+      font-size: ptrm(18);
+    }
+
+    &-main {
+      width: 100%;
+      display: flex;
+      gap: ptrm(35);
+      align-items: center;
+    }
+
+    &-value {
+      min-width: ptrm(70);
+      white-space: nowrap;
+      font-size: ptrm(18);
+      text-align: end;
+      flex-shrink: 0;
+    }
+  }
+
+  &__result {
+    width: 100%;
+    max-width: ptrm(480);
+    min-height: ptrm(435);
+    padding-block: ptrm(63) ptrm(30);
+    padding-inline: ptrm(50);
+    border-radius: ptrm(20);
+    background-color: var(--color-light);
+
+    @include mobile {
+      max-width: none;
+    }
+
+    &-params {
+      width: 100%;
+      display: flex;
+      gap: ptrm(35);
+      flex-direction: column;
+    }
+
+    &-param {
+      width: 100%;
+      display: flex;
+      gap: ptrm(10);
+      align-items: center;
+      justify-content: space-between;
+
+      &-name {
+        font-size: ptrm(18);
+        font-weight: 400;
+      }
+
+      &-value {
+        color: var(--color-main);
+        font-size: ptrm(28);
+        font-weight: 600;
+      }
+    }
+
+    &-separator {
+      width: 100%;
+      height: ptrm(1);
+      margin-block: ptrm(40) ptrm(22);
+      display: inline-block;
+      background-color: alpha(var(--color-dark), 0.5);
+    }
+
+    &-preview {
+      width: 100%;
+      display: flex;
+      gap: ptrm(30);
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+
+      &-image {
+        width: ptrm(215);
+        height: ptrm(108);
+      }
+
+      &-name {
+        font-size: ptrm(18);
+      }
+    }
+  }
+
+  &__range {
+    max-width: none;
+  }
+}

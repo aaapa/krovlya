@@ -1,0 +1,129 @@
+.result {
+  width: 100%;
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(40);
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__total {
+    width: 100%;
+    display: flex;
+    gap: ptrm(15);
+    align-items: center;
+    flex-direction: column;
+
+    &-main {
+      padding: ptrm(25);
+      display: flex;
+      gap: ptrm(15);
+      align-items: center;
+      flex-direction: column;
+      justify-content: center;
+      border-radius: ptrm(20);
+      background-color: rgba(49, 102, 207, 0.10);      
+    }
+
+    &-price {
+      color: var(--color-main);
+      @include fluid-text(40, 20);
+      font-weight: 800;
+    }
+
+    &-hint {
+      color: alpha(var(--color-dark), 0.5);
+      max-width: ptrm(500);
+      text-align: center;
+    }
+  }
+
+  &__main {
+    width: 100%;
+    display: grid;
+    gap: ptrm(20);
+    grid-template-columns: repeat(2, 1fr);
+
+    @include mobile {
+      display: flex;
+      flex-direction: column;
+    }
+  }
+
+  &__section {
+    padding-block: ptrm(32) ptrm(24);
+    padding-inline: ptrm(30) ptrm(20);
+    display: flex;
+    gap: ptrm(20);
+    flex-direction: column;
+    border-radius: ptrm(20);
+    background-color: rgba(49, 102, 207, 0.10);
+
+    &-title {
+      font-size: ptrm(18);
+      font-weight: 600;
+    }
+  }
+
+  &__params {
+    width: 100%;
+    display: flex;
+    gap: ptrm(15);
+    flex-direction: column;
+
+    &-item {
+      width: 100%;
+    }
+  }
+
+  &__param {
+    width: 100%;
+    display: flex;
+    gap: ptrm(10);
+    align-items: center;
+    justify-content: space-between;
+
+    &-title {
+      color: alpha(var(--color-dark), 0.5);
+      font-size: ptrm(18);
+    }
+
+    &-details {
+      display: flex;
+      gap: ptrm(20);
+      align-items: center;
+    }
+
+    &-calc {
+      color: alpha(var(--color-dark), 0.5);
+    }
+
+    &-price {
+      color: var(--color-main);
+      font-size: ptrm(18);
+      font-weight: 600;
+    }
+
+    &-value {
+      font-size: ptrm(18);
+    }
+  }
+
+  &__separator {
+    width: 100%;
+    height: ptrm(1);
+    display: inline-block;
+    background-color: alpha(var(--color-dark), 0.5);
+  }
+
+  &__button {
+    &-icon {
+      &::before {
+        background-color: white;
+      }
+    }
+  }
+}

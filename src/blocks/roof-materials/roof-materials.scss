@@ -1,0 +1,108 @@
+.roof-materials {
+  width: 100%;
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(30);
+    flex-direction: column;
+  }
+
+  &__info {
+    display: flex;
+    gap: ptrm(5);
+    flex-direction: column;
+  }
+
+  &__subtitle {
+    font-size: ptrm(16);
+    color: alpha(var(--color-dark), 0.5);
+  }
+
+  &__list {
+    display: grid;
+    gap: ptrm(16);
+    grid-template-columns: repeat(auto-fill, minmax(ptrm(200), 1fr));
+
+    &-item {
+      height: 100%;
+      display: flex;
+    }
+  }
+
+  &__card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    border-radius: ptrm(20);
+    border: ptrm(2) solid transparent;
+    @include trns;
+    background-color: var(--color-light);
+
+    &--is-selected {
+      border-color: var(--color-main);
+    }
+
+    @include hover {
+      &:not(.roof-materials__card--is-selected) {
+        background-color: #E8E9EA;
+      }
+    }
+
+    &:active {
+      &:not(.roof-materials__card--is-selected) {
+        scale: var(--scale);
+      }
+    }
+
+    &-image {
+      width: 100%;
+      height: ptrm(280);
+      object-fit: cover;
+      border-radius: ptrm(20);
+    }
+
+    &-main {
+      padding-block: ptrm(25) ptrm(20);
+      padding-inline: ptrm(10);
+      display: flex;
+      gap: ptrm(25);
+      flex-direction: column;
+    }
+
+    &-info {
+      display: flex;
+      gap: ptrm(5);
+      flex-direction: column;
+    }
+
+    &-title {
+      font-size: ptrm(18);
+      font-weight: 400;
+    }
+
+    &-desc {
+      color: alpha(var(--color-dark), 0.5);
+    }
+
+    &-price-group {
+      line-height: 145%;
+      text-transform: lowercase;
+    }
+
+    &-value {
+      color: var(--color-main);
+      font-size: ptrm(18);
+      font-weight: 600;
+    }
+
+    &-material {
+      color: alpha(var(--color-dark), 0.5);
+    }
+
+    &-color-count {
+      color: alpha(var(--color-dark), 0.5);
+    }
+  }
+}

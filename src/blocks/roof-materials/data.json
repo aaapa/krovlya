@@ -1,0 +1,65 @@
+[
+  {
+    "id": "metallocherepica",
+    "title": "Металлочерепица",
+    "description": "самая популярная, до 50 лет",
+    "price_from": 470,
+    "price_material": 700,
+    "colors_meta": "12 RAL",
+    "image": "imgs/roof-materials/roof-materials-1.webp"
+  },
+  {
+    "id": "gibkaya-cherepica",
+    "title": "Гибкая черепица",
+    "description": "тихо в дождь, для сложных форм",
+    "price_from": 520,
+    "price_material": 650,
+    "colors_meta": "8 цветов",
+    "image": "imgs/roof-materials/roof-materials-2.webp"
+  },
+  {
+    "id": "profnastil",
+    "title": "Профнастил",
+    "description": "бюджетно и быстро",
+    "price_from": 400,
+    "price_material": 500,
+    "colors_meta": "12 RAL",
+    "image": "imgs/roof-materials/roof-materials-3.webp"
+  },
+  {
+    "id": "klikfalc",
+    "title": "Кликфальц",
+    "description": "современный фальц без замка",
+    "price_from": 1600,
+    "price_material": 1100,
+    "colors_meta": "8 цветов",
+    "image": "imgs/roof-materials/roof-materials-4.webp"
+  },
+  {
+    "id": "falcevaya-stal",
+    "title": "Фальцевая (рулонная сталь)",
+    "description": "премиум, классика жанра",
+    "price_from": 2800,
+    "price_material": 1100,
+    "colors_meta": "8 цветов",
+    "image": "imgs/roof-materials/roof-materials-5.webp"
+  },
+  {
+    "id": "keramicheskaya-cherepica",
+    "title": "Керамическая черепица",
+    "description": "натуральная, 100+ лет",
+    "price_from": 850,
+    "price_material": 1900,
+    "colors_meta": "6 оттенков",
+    "image": "imgs/roof-materials/roof-materials-6.webp"
+  },
+  {
+    "id": "ondulin",
+    "title": "Ондулин",
+    "description": "дача, легкий монтаж",
+    "price_from": 350,
+    "price_material": 320,
+    "colors_meta": "4 цвета",
+    "image": "imgs/roof-materials/roof-materials-7.webp"
+  }
+]

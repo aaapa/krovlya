@@ -1,0 +1,80 @@
+.contacts {
+  width: 100%;
+  padding-block: ptrm(40) fluid(120, 30);
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  content-visibility: auto;
+  contain-intrinsic-size: auto ptrm(470);
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: fluid(120, 20);
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  &__main {
+    width: 100%;
+    display: flex;
+    gap: ptrm(30);
+    align-items: center;
+    justify-content: center;
+
+    @include mobile {
+      align-items: start;
+      flex-direction: column;
+      justify-content: start;
+    }
+  }
+
+  &__data {
+    display: flex;
+    gap: ptrm(30);
+    align-items: start;
+    flex-direction: column;
+    font-style: normal;
+  }
+
+  &__item {
+    display: flex;
+    gap: ptrm(15);
+    flex-direction: column;
+  }
+
+  &__link {
+    color: alpha(var(--color-dark), 0.6);
+    @include fluid-text(28, 18);
+    display: inline-block;
+    @include trns;
+
+    @include hover {
+      color: var(--color-main);
+      text-decoration: underline;
+    }
+
+    &:active {
+      scale: var(--scale);
+    }
+  }
+
+  &__text {
+    color: alpha(var(--color-dark), 0.5);
+    font-size: ptrm(18);
+  }
+
+  &__map {
+    width: 100%;
+    max-width: ptrm(680);
+    min-height: ptrm(320);
+
+    &-iframe {
+      width: 100%;
+      height: ptrm(320);
+      border-radius: ptrm(20);
+    }
+  }
+}

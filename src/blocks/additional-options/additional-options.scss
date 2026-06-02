@@ -1,0 +1,114 @@
+.additional-options {
+  width: 100%;
+
+  &__inner {
+    width: 100%;
+    display: flex;
+    gap: ptrm(30);
+    flex-direction: column;
+  }
+
+  &__info {
+    display: flex;
+    gap: ptrm(5);
+    flex-direction: column;
+  }
+
+  &__subtitle {
+    color: alpha(var(--color-dark), 0.5);
+  }
+
+  &__list {
+    display: grid;
+    gap: ptrm(20);
+    grid-template-columns: repeat(auto-fit, minmax(ptrm(380), 1fr));
+
+    &-item {
+      width: 100%;
+      display: flex;
+    }
+  }
+
+  &__card {
+    width: 100%;
+    min-height: ptrm(90);
+    padding: ptrm(20) ptrm(15);
+    display: flex;
+    align-items: center;
+    border-radius: ptrm(20);
+    cursor: pointer;
+    @include trns;
+    background-color: var(--color-light);
+
+    &--is-selected {
+      border-color: var(--color-main);
+    }
+
+    @include hover {
+      &:not(.additional-options__card--is-selected) {
+        background-color: #E8E9EA;
+      }
+    }
+
+    &:active {
+      &:not(.additional-options__card--is-selected) {
+        scale: var(--scale);
+      }
+    }
+
+    &-checkbox {
+      @include square(ptrm(24));
+      appearance: none;
+      position: relative;
+      border-radius: ptrm(5);
+      @include trns;
+      border: ptrm(1) solid var(--color-dark);
+
+      @include hover {
+        border-color: alpha(var(--color-main), 0.70);
+      }
+
+      &:checked {
+        border-color: var(--color-main);
+      }
+      
+      &::before {
+        content: "";
+        width: ptrm(6);
+        height: ptrm(12);
+        position: absolute;
+        top: ptrm(3);
+        left: ptrm(8);
+        transform: rotate(45deg);
+        opacity: 0;
+        @include trns(0.2s);
+        border-right: ptrm(3) solid var(--color-main);
+        border-bottom: ptrm(3) solid var(--color-main);
+      }
+
+        &:checked::before {
+          opacity: 1;
+        }
+    }
+
+    &-info {
+      margin-inline: ptrm(10) ptrm(25);
+      display: flex;
+      gap: ptrm(2);
+      flex-direction: column;
+    }
+
+    &-title {
+      font-weight: 400;
+    }
+
+    &-desc {
+      color: alpha(var(--color-dark), 0.5);
+    }
+
+    &-price {
+      color: var(--color-main);
+      font-weight: 600;
+    }
+  }
+}

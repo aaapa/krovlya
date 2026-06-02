@@ -1,0 +1,97 @@
+$inputHeight: ptrm(50);
+$textareaHeight: ptrm(95);
+
+.field {
+  min-height: $inputHeight;
+  display: block;
+  position: relative;
+
+  &__input,
+  &__textarea {
+    color: alpha(var(--color-secondary), 0.50);
+    width: 100%;
+    padding-inline: ptrm(20);
+    border-radius: ptrm(15);
+    background-color: #F0F1F2;
+    @include trns;
+  }
+
+  &__input {
+    height: $inputHeight;
+
+    &:focus-visible + .field__placeholder,
+    &:not(:placeholder-shown) + .field__placeholder,
+    &:-webkit-autofill + .field__placeholder {
+      height: auto;
+      transform: translateY(ptrm(-20));
+    }
+
+    @include hover {
+      &:not(:focus-visible) + .field__placeholder {
+        color: var(--color-main);
+      }
+    }
+  }
+
+  &__textarea {
+    height: $textareaHeight;
+    padding-block: ptrm(10) ptrm(20);
+    padding-inline: ptrm(20);
+    resize: vertical;
+
+    &:focus-visible + .field__placeholder,
+    &:not(:placeholder-shown) + .field__placeholder {
+      height: auto;
+      transform: translateY(ptrm(-35));
+
+      .field__placeholder-long {
+        opacity: 0;
+        visibility: hidden;
+      }
+
+      .field__placeholder-short {
+        opacity: 1;
+        visibility: visible;
+      }
+    }
+
+    @include hover {
+      &:not(:focus-visible) + .field__placeholder {
+        color: var(--color-main);
+      }
+    }
+  }
+
+  &__placeholder {
+    color: alpha(var(--color-secondary), 0.50);
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    position: absolute;
+    top: ptrm(0);
+    left: ptrm(0);
+    padding-inline: ptrm(20);
+    pointer-events: none;
+    @include trns(0.30s);
+  }
+
+  &__textarea + &__placeholder {
+    display: block;
+    padding-block: ptrm(15);
+  }
+
+  &__placeholder-long {
+    display: block;
+    @include trns(0.20s);
+  }
+
+  &__placeholder-short {
+    position: absolute;
+    top: ptrm(15);
+    left: ptrm(20);
+    opacity: 0;
+    visibility: hidden;
+    @include trns(0.20s);
+  }
+}

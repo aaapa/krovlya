@@ -1,0 +1,60 @@
+.icon {
+  @include square(ptrm(40));
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+
+  &::before {
+    content: "";
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    mask-position: center center;
+    mask-size: cover;
+    mask-repeat: no-repeat;
+  }
+
+  &--arrow-right-long {
+    width: ptrm(45);
+    height: ptrm(12);
+
+    &::before {
+      background-color: black;
+      mask-image: url("icons/arrow-right-long.svg");
+    }
+  }
+
+  &--arrow-left-long {
+    width: ptrm(45);
+    height: ptrm(12);
+
+    &::before {
+      background-color: black;
+      mask-image: url("icons/arrow-left-long.svg");
+    }
+  }
+
+  &--arrow-down {
+    width: ptrm(13);
+    height: ptrm(45);
+
+    &::before {
+      background-color: white;
+      mask-image: url("icons/arrow-down.svg");
+      mask-size: contain;
+    }
+  }
+
+  &--add-file {
+    @include square(ptrm(35));
+
+    &::before {
+      background-color: black;
+      mask-image: url("icons/add-file.svg");
+    }
+  }
+}
